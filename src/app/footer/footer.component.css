@@ -1,0 +1,9 @@
+.site-footer {
+    background: rgb(0, 115, 255);
+    color: #ffffff;
+}
+
+.site-footer .container {
+    padding: 12px 0;
+    font-size: .9rem;
+}

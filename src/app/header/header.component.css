@@ -1,0 +1,31 @@
+.site-header {
+    background: rgb(0, 115, 255);
+
+}
+
+.site-header .container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 0;
+}
+
+.brand {
+    font-weight: 700;
+    color: rgb(255, 255, 255);
+}
+
+.primary-nav ul {
+    display: flex;
+    gap: 12px;
+}
+
+.primary-nav a {
+    padding: 6px 10px;
+    border-radius: 6px;
+    color: #ffffff;
+}
+
+.primary-nav a:hover {
+    background: #359ee0;
+}
